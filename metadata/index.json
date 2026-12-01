@@ -2,6 +2,10 @@
   "schemaVersion": 1,
   "months": [
     {
+      "month": "2026-12",
+      "count": 1
+    },
+    {
       "month": "2026-11",
       "count": 29
     },
